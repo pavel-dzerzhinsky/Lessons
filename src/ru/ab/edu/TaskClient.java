@@ -37,7 +37,7 @@ public class TaskClient {
                 out.println(s);                          // println + autoflush = строка ушла в сеть
                 System.out.print("out: ");
 
-                List<String> lines = in.lines().toList();
+                //List<String> lines = in.lines().toList();
                 try {
                     in.lines().forEach(System.out::println);
                 } catch (Exception stoe) {
