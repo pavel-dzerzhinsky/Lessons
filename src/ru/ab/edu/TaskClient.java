@@ -1,11 +1,8 @@
 package ru.ab.edu;
-import ru.ab.edu.service.DBTaskManager;
-import ru.ab.edu.service.TaskManager;
 
 import java.io.*;
 import java.net.*;
 import java.nio.charset.StandardCharsets;
-import java.util.List;
 
 public class TaskClient {
     public static void main(String[] args) throws IOException {
@@ -48,8 +45,6 @@ public class TaskClient {
                     System.out.println("OK. Closing the connection");
                     break;
                 }
-
-
 
 
             }
